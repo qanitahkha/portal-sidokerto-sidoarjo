@@ -1,0 +1,12 @@
+Taruh foto di folder ini dengan nama persis seperti berikut (format .jpg, tegak, rasio 4:5):
+subagyo.jpg
+kusnan.jpg
+dwi-mulyaningsih.jpg
+harry-kurniawan.jpg
+hariyanto.jpg
+m-salim-abdillah.jpg
+danang-setyo-tri-prabowo.jpg
+renny-dwi-firmasari.jpg
+taufik-hidayat.jpg
+bagan-struktur.jpg   (foto bagan struktur organisasi)
+Foto otomatis muncul setelah situs di-deploy ulang. Tidak perlu mengubah kode.
